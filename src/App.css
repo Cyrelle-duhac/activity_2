@@ -1,0 +1,110 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #fdfbfb, #f7f1e3);
+}
+
+.app-container {
+  text-align: center;
+  padding: 30px;
+}
+
+.title {
+  margin-bottom: 20px;
+   color: #333;
+}
+
+.subtitle {
+  color: rgb(0, 0, 0);
+  margin-bottom: 30px;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* FORM CARD */
+.form-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 300px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  text-align: left;
+}
+
+.form-card h2 {
+  margin-bottom: 15px;
+   color: #333;
+}
+
+.form-card label {
+  font-size: 14px;
+  font-weight: 600;
+  display: block;
+  margin-top: 10px;
+   color: #333;
+}
+
+.form-card input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+   color: #333;
+}
+
+.clear-btn {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background-color: #ff6b6b;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* SUMMARY CARD */
+.summary-card {
+  background: linear-gradient(135deg, #ff7e5f, #e63946);
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 300px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: left;
+  color: #fffafc
+}
+
+.summary-card h2 {
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+.summary-item {
+  margin: 6px 0;
+  color: #ffeef5;
+}
+
+.total-burn {
+  margin-top: 15px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffffff;
+  font-weight: bold;
+}
+input::placeholder {
+  color: #888;
+}
+.form-card input:focus {
+  outline: none;
+  border: 1px solid #ff66b2;
+  box-shadow: 0 0 4px rgba(255, 102, 178, 0.4);
+}
